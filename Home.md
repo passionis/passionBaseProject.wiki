@@ -1,4 +1,2 @@
 学习自己搭建项目框架
-1：添加忽略文件
-此处添加的忽略文件是GitHub推荐的忽略文件配置
-GitHub忽略文件地址：https://github.com/github/gitignore
+1. [添加忽略文件](https://github.com/passionis/passionBaseProject/wiki/%E5%BF%BD%E7%95%A5%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE) 添加忽略文件
